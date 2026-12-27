@@ -1,0 +1,77 @@
+# Copyright (C) 2026 Hossam Omran
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Alef Arabic Search 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/alef-arabic-search\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-22T17:40:12+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: alef-arabic-search\n"
+
+#. Plugin Name of the plugin
+#: alef-arabic-search.php
+#: includes/class-alefas-settings.php:31
+#: includes/class-alefas-settings.php:88
+msgid "Alef Arabic Search"
+msgstr ""
+
+#. Description of the plugin
+#: alef-arabic-search.php
+msgid "Makes WordPress and WooCommerce search find Arabic words however they are typed: with or without hamza, taa marbuta or harakat."
+msgstr ""
+
+#. Author of the plugin
+#: alef-arabic-search.php
+msgid "Hossam Omran"
+msgstr ""
+
+#. Author URI of the plugin
+#: alef-arabic-search.php
+msgid "https://hossamomran.dev/"
+msgstr ""
+
+#: includes/class-alefas-settings.php:32
+msgid "Arabic Search"
+msgstr ""
+
+#: includes/class-alefas-settings.php:72
+msgid "Settings"
+msgstr ""
+
+#: includes/class-alefas-settings.php:81
+msgid "Hamza"
+msgstr ""
+
+#: includes/class-alefas-settings.php:82
+msgid "Alef maqsura"
+msgstr ""
+
+#: includes/class-alefas-settings.php:83
+msgid "Digits"
+msgstr ""
+
+#: includes/class-alefas-settings.php:84
+msgid "Harakat and tatweel"
+msgstr ""
+
+#: includes/class-alefas-settings.php:89
+msgid "Your site search already matches these spellings. There is nothing to set up."
+msgstr ""
+
+#: includes/class-alefas-settings.php:108
+msgid "Taa marbuta"
+msgstr ""
+
+#: includes/class-alefas-settings.php:112
+msgid "Treat ة and ه as the same letter"
+msgstr ""
+
+#: includes/class-alefas-settings.php:114
+msgid "Many people type مدرسه for مدرسة. Turn this off if your content depends on the difference."
+msgstr ""
